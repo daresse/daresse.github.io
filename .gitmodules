@@ -1,0 +1,6 @@
+[submodule "themes/night"]
+	path = themes/night
+	url = git@github.com:lordmathis/hugo-theme-nightfall.git
+[submodule "themes/lambda"]
+	path = themes/lambda
+	url = git@github.com:koenemans/lambda.git
