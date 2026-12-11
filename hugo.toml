@@ -1,0 +1,13 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Thomas (Daresse) Hernandez'
+theme = ['lambda']
+[menu]
+  [[menu.main]]
+    name = "About me"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 20
