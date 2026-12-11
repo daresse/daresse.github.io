@@ -1,6 +1,6 @@
 +++
 date = '2026-12-02T14:16:15+01:00'
-draft = true
+draft = false 
 title = 'THCON2026 - XssInTheWeb - WriteUp'
 summary = '2026 THCON Web challenge writeup'
 +++
