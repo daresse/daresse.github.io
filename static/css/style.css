@@ -22,7 +22,7 @@
 .lambda-logo {
     color: var(--color-orange-accent);
     font-weight: bold;
-    font-size: 0.7em;
+    font-size: 2em;
     text-shadow: 0 0 15px rgba(255, 102, 0, 0.8);
     margin-right: var(--space-sm);
     display: inline-block;
@@ -32,7 +32,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    max-width: 70ch;
+    max-width: 150ch;
     margin: auto;
     padding: 0 var(--space-md);
     line-height: 1.6;
@@ -76,6 +76,7 @@ header nav ul li::before {
 header nav ul li a {
     position: relative;
     padding-bottom: 0.2rem;
+    font-size: 1.3rem;
 }
 
 header nav ul li a.active {
@@ -106,7 +107,7 @@ h6 {
 }
 
 h1 {
-    font-size: 1.4rem;
+    font-size: 2.5rem;
     color: var(--color-orange-primary);
     text-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
     border-left: none;
@@ -114,7 +115,7 @@ h1 {
 }
 
 h2 {
-    font-size: 0.9rem;
+    font-size: 2rem;
     color: var(--color-orange-primary);
     text-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
     border-left: 4px solid var(--color-green-primary);
@@ -122,7 +123,7 @@ h2 {
 }
 
 h3 {
-    font-size: 0.65rem;
+    font-size: 1.75rem;
     color: var(--color-orange-primary);
     text-shadow: 0 0 8px rgba(255, 140, 0, 0.4);
     border-left: 3px solid var(--color-green-primary);
@@ -132,7 +133,7 @@ h3 {
 h4,
 h5,
 h6 {
-    font-size: 0.5rem;
+    font-size: 1.4rem;
     color: var(--color-orange-light);
     text-shadow: 0 0 5px rgba(255, 140, 0, 0.3);
     border-left: 2px solid var(--color-green-primary);
@@ -182,7 +183,7 @@ main article a:not(h1 a):not(h2 a):not(h3 a):not(h4 a):not(h5 a):not(h6 a):hover
 
 code {
     font-family: monospace;
-    font-size: 0.3em;
+    font-size: 1rem;
     background-color: var(--color-bg-medium);
     color: var(--color-green-primary);
     padding: 0.2rem 0.4rem;
@@ -241,12 +242,13 @@ article time {
     display: inline-block;
     margin-right: var(--space-sm);
     color: var(--color-text-dim);
-    font-size: 0.3em;
+    font-size: 1.2em;
 }
 
 /* Tags on summary pages (inline format) */
 article section {
     margin-top: var(--space-sm);
+    font-size: 1.5rem;
 }
 
 /* Read more link styling */
@@ -311,7 +313,7 @@ aside {
 
 aside h2 {
     margin-top: 0;
-    font-size: 1rem;
+    font-size: 1.7rem;
 }
 
 aside nav ul {
@@ -330,7 +332,7 @@ body > footer {
 /* Breadcrumbs styles */
 .breadcrumbs {
     margin-bottom: var(--space-md);
-    font-size: 0.7em;
+    font-size: 1.4em;
     color: var(--color-text-primary);
 }
 
