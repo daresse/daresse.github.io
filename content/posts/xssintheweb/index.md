@@ -135,7 +135,7 @@ Maybe we can get some Template injection going ?
 
 **result :**
 
-![alt text](image-18.png)
+`7777777`
 
 Jinja2 OK
 
