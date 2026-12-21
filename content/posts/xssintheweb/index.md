@@ -237,6 +237,6 @@ and we just have to cat the flag from there:
 
 Making this challenge was a precious experience and it lead me to dig into subjects that I would have otherwise probably overlooked like python objects internal structure. I hope it wasn't too frustrating, I really wanted to show how much information some injections vulnerability can give to an attacker. Introspection queries / payloads should always be part of your arsenal when starting a CTF, lots of guessing can be avoided this way. Always try to get as much information as possible from what you have access to. 
 
-I can't wait to make more challenges and discover new things about cybersecurity. If you want to try and make your own challenge feel free to contact me and maybe sumbit your first challenge for the 2027 THCON_CTF. My first ever challenge was part of the 2025 THCON_CTF. 
+I can't wait to make more challenges and discover new things about cybersecurity. If you want to try and make your own challenge feel free to contact me and maybe sumbit your first challenge for the 2027 THCON_CTF. My first ever challenge was part of the 2025 THCON_CTF. (writeup comming soon I'm catching up)
 
 For any feedback or questions my contact informations are on the main page of this website :D 
