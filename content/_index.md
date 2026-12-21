@@ -1,9 +1,5 @@
 ---
-title: "index"
-showDate: false
-showShare: false
-comments: false
-nosearch: false
+title: "About"
 ---
 
 I mainly work on:
